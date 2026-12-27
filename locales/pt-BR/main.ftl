@@ -1,5 +1,5 @@
 # General
-app-title = Brasfoot Next
+app-title = GESTOR DA BOLA
 season-label = Temporada { $season }
 date-short = { $day }/{ $month }/{ $year }
 decimal-separator = ,
@@ -122,15 +122,15 @@ tables-tab-international = Internacional
 tables-tab-national-teams = Seleções
 
 # Start screen
-start-subtitle = Escolha uma carreira para continuar ou importe um save do Brasfoot
+start-subtitle = Escolha uma carreira para continuar ou importe um save do GESTOR DA BOLA
 start-own-careers = Suas carreiras
-start-no-careers = Nenhuma carreira ainda. Comece um jogo novo ou importe um save do Brasfoot abaixo.
+start-no-careers = Nenhuma carreira ainda. Comece um jogo novo ou importe um save do GESTOR DA BOLA abaixo.
 start-career-detail = { $coach } · { $season }ª temporada · { $date }
-start-import = Importar save do Brasfoot
+start-import = Importar save do GESTOR DA BOLA
 start-import-hint = Saves em { $folder }/sav. O original não é alterado: a carreira vira um save novo deste app.
 start-open-file = Abrir outro arquivo
 start-open-file-hint = Caminho de um arquivo .s22 ou .bfn
-start-import-detail = Save do Brasfoot, vira uma carreira nova
+start-import-detail = Save do GESTOR DA BOLA, vira uma carreira nova
 start-open = Abrir
 start-error-read = Não foi possível abrir: { $reason }
 start-backup = Cópia de segurança
@@ -157,7 +157,7 @@ toolbar-coaches = Técnicos
 toolbar-market = Mercado
 toolbar-awards = Prêmios
 toolbar-newspaper = Jornal
-newspaper-title = Gazeta do Brasfoot
+newspaper-title = Gazeta do GESTOR DA BOLA
 newspaper-subtitle = O diário do futebol mundial
 newspaper-no-selection = Selecione uma matéria à esquerda para ler.
 newspaper-section-all = Todas
@@ -181,7 +181,7 @@ newspaper-previous = Anterior
 newspaper-next = Próxima
 newspaper-position = { $at } de { $total }
 
-# Gazeta do Brasfoot: NewsEvent
+# Gazeta do GESTOR DA BOLA: NewsEvent
 news-staff-hired-title = { $club } contrata { $name }
 news-staff-hired-body = <b>Reforço na comissão técnica</b><br><br>{ $name } ({ $role }, { $profile }, nível { $level }) chega com salário de { $wage }/mês.
 news-owner-arrived-title = Investidor compra o { $club }
