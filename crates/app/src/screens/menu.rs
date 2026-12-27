@@ -55,7 +55,7 @@ pub fn page<R>(ui: &mut egui::Ui, width: f32, add_contents: impl FnOnce(&mut egu
 
 /// A soft vertical gradient with a faint glow of the accent at the top.
 fn backdrop(p: &Painter, rect: Rect) {
-    let top = Color32::from_rgb(0x15, 0x20, 0x37);
+    let top = Color32::from_rgb(0x0f, 0x29, 0x22);
     let mut mesh = egui::Mesh::default();
     mesh.colored_vertex(rect.left_top(), top);
     mesh.colored_vertex(rect.right_top(), top);
@@ -68,7 +68,7 @@ fn backdrop(p: &Painter, rect: Rect) {
     // many faint rings so the glow has no visible edge
     for i in 0..16 {
         let radius = 560.0 - i as f32 * 30.0;
-        p.circle_filled(center, radius, Color32::from_rgba_unmultiplied(0x3b, 0x82, 0xf6, 2));
+        p.circle_filled(center, radius, Color32::from_rgba_unmultiplied(0x10, 0xb9, 0x81, 2));
     }
 }
 

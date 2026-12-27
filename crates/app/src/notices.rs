@@ -20,7 +20,7 @@ use crate::{glyphs, motion, theme};
 /// The feed of notices, read on start (the `main` branch of the repository).
 pub const FEED_URL: &str = "https://raw.githubusercontent.com/Brasfoot-Next/brasfoot-next/main/notices.json";
 /// The project's Discord server.
-pub const DISCORD_URL: &str = "https://discord.gg/Hf6BXCdGzK";
+pub const DISCORD_URL: &str = "https://discord.gg/5yptdRRBj";
 
 /// How long a notice that goes away on its own stays, and its fades.
 const DEFAULT_SECONDS: f64 = 6.0;

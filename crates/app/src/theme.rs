@@ -6,35 +6,35 @@ use std::sync::Arc;
 use eframe::egui::{self, Color32, CornerRadius, FontData, FontDefinitions, FontFamily, FontId, Stroke, Visuals};
 
 /// `Visual.FUNDO`
-pub const BACKGROUND: Color32 = Color32::from_rgb(0x12, 0x1a, 0x2b);
+pub const BACKGROUND: Color32 = Color32::from_rgb(0x0c, 0x1a, 0x16);
 /// The window behind the game's panels (`Fundo`).
-pub const OUTER: Color32 = Color32::from_rgb(0x0b, 0x11, 0x1e);
+pub const OUTER: Color32 = Color32::from_rgb(0x07, 0x11, 0x0e);
 /// `Visual.PAINEL`
-pub const PANEL: Color32 = Color32::from_rgb(0x17, 0x21, 0x36);
+pub const PANEL: Color32 = Color32::from_rgb(0x10, 0x24, 0x1e);
 /// `Visual.LINHA_ALT`
-pub const ROW_ALT: Color32 = Color32::from_rgb(0x1b, 0x26, 0x3e);
+pub const ROW_ALT: Color32 = Color32::from_rgb(0x14, 0x2c, 0x25);
 /// `Visual.CABECALHO`
-pub const HEADER: Color32 = Color32::from_rgb(0x0f, 0x16, 0x25);
+pub const HEADER: Color32 = Color32::from_rgb(0x09, 0x16, 0x12);
 /// `Visual.BORDA`
-pub const BORDER: Color32 = Color32::from_rgb(0x26, 0x32, 0x4a);
+pub const BORDER: Color32 = Color32::from_rgb(0x1e, 0x42, 0x36);
 /// `Visual.TEXTO`
 pub const TEXT: Color32 = Color32::from_rgb(0xdc, 0xe2, 0xec);
 /// `Visual.TEXTO_SUAVE`
 pub const MUTED: Color32 = Color32::from_rgb(0x8e, 0x9a, 0xb3);
 /// `Visual.DESTAQUE`
-pub const ACCENT: Color32 = Color32::from_rgb(0x3b, 0x82, 0xf6);
+pub const ACCENT: Color32 = Color32::from_rgb(0x10, 0xb9, 0x81);
 /// `Visual.SELECAO`
-pub const SELECTION: Color32 = Color32::from_rgb(0x27, 0x4a, 0x86);
+pub const SELECTION: Color32 = Color32::from_rgb(0x0f, 0x51, 0x3e);
 /// The grid lines of the table headers.
 pub const GRID: Color32 = Color32::from_rgb(0x3a, 0x47, 0x63);
 /// A row under the mouse (the modern touch; the game has no hover).
-pub const HOVER: Color32 = Color32::from_rgb(0x24, 0x34, 0x55);
+pub const HOVER: Color32 = Color32::from_rgb(0x17, 0x38, 0x2e);
 /// A table card under the mouse.
-pub const CARD_HOVER: Color32 = Color32::from_rgb(0x2b, 0x3b, 0x5e);
+pub const CARD_HOVER: Color32 = Color32::from_rgb(0x1c, 0x44, 0x38);
 /// `Paineis.PAINEL_ALTO`
-pub const PANEL_HIGH: Color32 = Color32::from_rgb(0x22, 0x30, 0x4d);
+pub const PANEL_HIGH: Color32 = Color32::from_rgb(0x19, 0x39, 0x30);
 /// `Paineis.CARTAO`
-pub const CARD: Color32 = Color32::from_rgb(0x1f, 0x2b, 0x45);
+pub const CARD: Color32 = Color32::from_rgb(0x13, 0x2b, 0x24);
 /// The game's dark buttons ("Escalar Time").
 pub const BUTTON: Color32 = Color32::from_rgb(0x27, 0x2f, 0x3e);
 /// `Visual.ENERGIA_ALTA`, `ENERGIA_MEDIA`, `ENERGIA_BAIXA`
