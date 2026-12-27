@@ -1,6 +1,6 @@
-# Brasfoot Next
+# GESTOR DA BOLA
 
-**Brasfoot Next** é uma reescrita em Rust do Brasfoot 22-23, ampliada com novos sistemas de gestão. A base é o mesmo jogo: o mesmo motor de partida, as mesmas regras, as mesmas telas, só que com visual moderno, código legível e rodando no desktop e no navegador.
+**GESTOR DA BOLA** é uma reescrita em Rust do Brasfoot 22-23, ampliada com novos sistemas de gestão. A base é o mesmo jogo: o mesmo motor de partida, as mesmas regras, as mesmas telas, só que com visual moderno, código legível e rodando no desktop e no navegador.
 
 > Projeto de fã, sem vínculo com os autores do Brasfoot original.
 
